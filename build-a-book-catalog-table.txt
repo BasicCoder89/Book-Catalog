@@ -1,0 +1,63 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Catalog</title>
+</head>
+
+<body>
+  <table>
+    <thead>
+      <th>Title</th>
+      <th>Author</th>
+      <th>Genre</th>
+      <th>Publication Year</th>
+    </thead>
+    <tbody>
+      <tr>
+        <td>High School Mathematics Extensions</td>
+        <td>Zhuo Jia Dai</td>
+        <td>K-12 mathematics</td>
+        <td>10 July 2025</td>
+      </tr>
+      <tr>
+        <td>Human Body</td>
+        <td>Shampa Ghosh</td>
+        <td>Human Body</td>
+        <td>16 June 2025</td>
+      </tr>
+      <tr>
+        <td>The Games shelf</td>
+        <td>WikiBooks</td>
+        <td>Games</td>
+        <td>2 January 2023</td>
+      </tr>
+      <tr>
+        <td>Paella de Marisco</td>
+        <td>WikiBooks</td>
+        <td>Cookbook</td>
+        <td>19 June 2025</td>
+      </tr>
+      <tr>
+        <td>The Computer Programming shelf</td>
+        <td>WikiBooks</td>
+        <td>Computer programming</td>
+        <td>30 August 2022</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="4">Total Books: 5</td>
+      </tr>
+    </tfoot>
+  </table>
+</body>
+
+</html>
+
+** end of index.html **
+
